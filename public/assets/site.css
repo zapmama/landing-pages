@@ -60,7 +60,7 @@ section { position: relative; }
 .brand .mark { height: 52px; width: auto; }
 .brand .lockup { display: flex; flex-direction: column; gap: 7px; }
 .brand .name { width: 176px; height: auto; }
-.brand .tag { font-size: 12px; line-height: 1; letter-spacing: .2em; text-transform: uppercase; color: #8AA3AD; white-space: nowrap; }
+.brand .tag { font-size: 12px; line-height: 1; letter-spacing: .246em; margin-right: -.246em; text-transform: uppercase; color: #8AA3AD; white-space: nowrap; }
 .header-cta { display: flex; align-items: center; gap: 24px; }
 .header-cta .phone { color: var(--cream); font-weight: 600; font-size: 15px; text-decoration: none; }
 .header-cta .phone:hover { color: var(--sand); }
