@@ -322,7 +322,7 @@ section { position: relative; }
 /* Local Business Display: photo bleeds to the left edge and rises into the section above */
 .display { background: var(--night); color: var(--cream); display: grid; grid-template-columns: 1fr 1fr; align-items: center; position: relative; z-index: 3; }
 .display-photo { margin: -72px 0 0; align-self: stretch; min-height: 520px; position: relative; }
-.display-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 60%; }
+.display-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; }
 .display-copy { padding: 96px max(24px, calc((100vw - var(--wrap)) / 2 + 32px)) 96px clamp(32px, 5vw, 80px); display: flex; flex-direction: column; gap: 20px; }
 .display h2 { color: var(--cream); font-size: clamp(34px, 3.8vw, 50px); text-wrap: balance; }
 .display p { color: #E3E9EB; max-width: 460px; }
