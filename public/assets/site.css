@@ -78,12 +78,15 @@ section { position: relative; }
 .hero .actions { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; padding-top: 4px; }
 .hero .text-link { color: var(--cream); font-weight: 600; text-underline-offset: 5px; }
 .hero .text-link:hover { color: var(--sand); }
-.hero-photo {
-  flex: 1 1 440px; max-width: 540px; margin: 0 0 -220px auto; position: relative; z-index: 2;
+.hero .wrap { min-height: 640px; position: static; }
+.hero-copy { flex: 0 1 560px; }
+.hero-photo { /* sits in the right half of the hero and fades into Night Sky */
+  position: absolute; top: 0; right: 0; bottom: 0; width: 50%; margin: 0; z-index: 1;
 }
-.hero-photo img { width: 100%; aspect-ratio: 1170 / 855; object-fit: cover; box-shadow: var(--lift); }
-.hero-photo::before { /* a sand frame offset behind the photo */
-  content: ""; position: absolute; inset: 28px -28px -28px 28px; border: 2px solid var(--sand); z-index: -1;
+.hero-photo img {
+  width: 100%; height: 100%; object-fit: cover; object-position: 60% center;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 38%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 38%);
 }
 
 /* The thin sunrise band from the homepage */
@@ -99,7 +102,7 @@ section { position: relative; }
 .steps li { padding: 22px 0; border-top: 1px solid rgba(22,46,54,.18); display: flex; flex-direction: column; gap: 6px; }
 .steps li:last-child { border-bottom: 1px solid rgba(22,46,54,.18); }
 .steps h3 { font-size: 26px; color: var(--teal); }
-.intro-side { flex: 1 1 420px; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 220px; }
+.intro-side { flex: 1 1 420px; display: flex; flex-direction: column; justify-content: flex-end; }
 .route {
   margin: 0 0 -300px; background: var(--night); padding: 40px 40px 32px; box-shadow: var(--lift);
   display: flex; flex-direction: column; gap: 20px; position: relative; z-index: 3;
@@ -209,9 +212,10 @@ section { position: relative; }
 @media (max-width: 860px) {
   .wrap { padding: 0 24px; }
   .hero .wrap { padding-top: 64px; }
-  .hero-photo { margin: 0 0 -120px; max-width: none; }
-  .hero-photo::before { inset: 16px -12px -16px 16px; }
-  .intro .wrap { padding-top: 168px; padding-bottom: 72px; }
+  .hero .wrap { min-height: 0; padding-bottom: 0; }
+  .hero-photo { position: static; width: auto; margin: 0 -24px; }
+  .hero-photo img { height: auto; aspect-ratio: 1170 / 855; -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 30%); mask-image: linear-gradient(180deg, transparent 0%, #000 30%); }
+  .intro .wrap { padding-top: 72px; padding-bottom: 72px; }
   .intro-side { padding-top: 0; }
   .route { margin-bottom: -160px; padding: 28px; }
   .wash .wrap { padding-top: 220px; padding-bottom: 80px; }
