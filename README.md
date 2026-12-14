@@ -21,5 +21,5 @@ The Worker project builds from `main`. `wrangler.jsonc` tells it to serve everyt
 
 ## Before launch
 
-- The quote form on the direct mail page has no handler yet (`action="#"`). Connect it to a form service or a Cloudflare Pages Function.
+- The quote form on the direct mail page has no handler yet (`action="#"`). Connect it to a form service or a small Cloudflare Worker function.
 - Fill in the turnaround answer in the FAQ.
