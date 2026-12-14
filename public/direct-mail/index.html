@@ -345,16 +345,17 @@
             <label><input type="checkbox" name="best_customer" value="Everyone nearby">Everyone nearby</label>
           </div>
         </fieldset>
-        <fieldset>
-          <legend>About how many homes do you want to reach?</legend>
-          <div class="options">
-            <label><input type="radio" name="homes" value="Under 1,000">Under 1,000</label>
-            <label><input type="radio" name="homes" value="1,000–2,500">1,000–2,500</label>
-            <label><input type="radio" name="homes" value="2,500–5,000">2,500–5,000</label>
-            <label><input type="radio" name="homes" value="5,000+">5,000+</label>
-            <label><input type="radio" name="homes" value="Not sure">Not sure</label>
-          </div>
-        </fieldset>
+        <div class="field">
+          <label for="homes">About how many homes do you want to reach?</label>
+          <select id="homes" name="homes">
+            <option value="" selected>Choose one</option>
+            <option>Under 1,000</option>
+            <option>1,000–2,500</option>
+            <option>2,500–5,000</option>
+            <option>5,000+</option>
+            <option>Not sure</option>
+          </select>
+        </div>
         <div class="form-foot">
           <button class="btn" type="submit">Get my quote</button>
         </div>
