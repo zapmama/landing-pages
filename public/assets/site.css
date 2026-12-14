@@ -103,9 +103,7 @@ section { position: relative; }
 .intro .wrap { display: flex; flex-wrap: wrap; gap: 56px 80px; padding-top: 104px; padding-bottom: 104px; }
 .intro-copy { flex: 1 1 480px; display: flex; flex-direction: column; gap: 24px; }
 .intro h2 { font-size: clamp(38px, 4.8vw, 60px); }
-.how-q { margin-top: 20px; display: flex; flex-direction: column; gap: 8px; }
-.how-q h3 { font-size: clamp(26px, 2.6vw, 32px); color: var(--night); letter-spacing: -0.02em; text-wrap: balance; }
-.steps { list-style: none; margin: 0; padding: 0; }
+.steps { list-style: none; margin: 16px 0 0; padding: 0; }
 .steps li { padding: 22px 0; border-top: 1px solid rgba(22,46,54,.18); display: flex; flex-direction: column; gap: 6px; }
 .steps li:last-child { border-bottom: 1px solid rgba(22,46,54,.18); }
 .steps h3 { font-size: 29px; color: var(--teal); }
@@ -174,7 +172,7 @@ section { position: relative; }
 
 /* Night band with a large serif statement; the print panel rises into it */
 .statement { background-color: var(--night); background-image: linear-gradient(rgba(22,46,54,.84), rgba(22,46,54,.84)), var(--photo, none); background-size: cover; background-position: center 40%; background-attachment: fixed; z-index: 1; }
-.statement .wrap { padding-top: 120px; padding-bottom: 300px; }
+.statement .wrap { padding-top: 120px; padding-bottom: 120px; }
 .statement p { max-width: 880px; margin: 0 auto; text-align: center; text-wrap: balance; font-family: var(--serif); font-size: clamp(30px, 3.9vw, 48px); line-height: 1.12; letter-spacing: -0.04em; color: var(--hazy); }
 .statement p span { color: var(--cream); }
 
@@ -225,7 +223,7 @@ section { position: relative; }
   background: radial-gradient(ellipse 90% 55% at 30% 115%, rgba(220,88,41,.5), rgba(220,88,41,0) 70%), var(--night);
   color: var(--cream); z-index: 2;
 }
-.quote .wrap { padding-bottom: 120px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-start; }
+.quote .wrap { padding-bottom: 200px; display: flex; flex-wrap: wrap; gap: 48px 72px; align-items: flex-start; }
 .quote-head { flex: 1 1 320px; padding-top: 96px; display: flex; flex-direction: column; gap: 20px; }
 .quote-head img { width: 44px; height: auto; }
 .quote h2 { color: var(--cream); font-size: clamp(40px, 5vw, 62px); }
@@ -278,7 +276,7 @@ section { position: relative; }
   .intro-side { padding-top: 0; }
   .wash .wrap { padding-top: 130px; padding-bottom: 80px; }
   .wash, .panel-section, .statement { background-attachment: scroll; }
-  .statement .wrap { padding-top: 80px; padding-bottom: 200px; }
+  .statement .wrap { padding-top: 80px; padding-bottom: 80px; }
   .panel { margin-top: -140px; }
   .pieces h3 { flex-basis: 100%; }
   .faq .wrap { padding-top: 80px; padding-bottom: 200px; }
@@ -292,3 +290,14 @@ section { position: relative; }
   .wash, .panel-section, .statement { background-attachment: scroll; }
 }
 .nowrap { white-space: nowrap; }
+
+/* Other printed pieces: a compact panel after the form, lifted over the quote section */
+.panel-section.compact { padding-bottom: 96px; }
+.compact .panel { max-width: 1080px; margin-top: -110px; padding: 48px clamp(24px, 4vw, 56px); }
+.compact .panel h2 { font-size: clamp(28px, 2.8vw, 36px); max-width: 640px; text-wrap: balance; }
+.compact .pieces { margin-top: 28px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.compact .pieces li, .compact .pieces li:last-child { flex-direction: column; flex-wrap: nowrap; gap: 8px; padding: 24px 0 0; border-bottom: 0; }
+.compact .pieces h3 { flex: none; font-size: 22px; flex-direction: column; align-items: flex-start; gap: 12px; }
+.compact .pieces .desc { flex: none; gap: 6px; font-size: 15px; }
+@media (max-width: 1000px) { .compact .pieces { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .compact .pieces { grid-template-columns: 1fr; gap: 0; } .compact .pieces li { padding: 20px 0; } .compact .panel { margin-top: -80px; } }
