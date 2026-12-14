@@ -57,8 +57,8 @@ section { position: relative; }
 .site-header { background: var(--night); position: relative; z-index: 5; }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 40px; min-height: 76px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.brand .mark { height: 34px; width: auto; }
-.brand .word { height: 30px; width: auto; }
+.brand .mark { height: 37px; width: auto; }
+.brand .word { height: 33px; width: auto; }
 .site-nav ul { display: flex; flex-wrap: wrap; gap: 8px 32px; list-style: none; margin: 0; padding: 0; }
 .site-nav a { color: var(--cream); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; }
 .site-nav a:hover { color: var(--sand); }
