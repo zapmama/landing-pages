@@ -172,7 +172,7 @@ section { position: relative; }
   background-color: var(--hazy);
   background-image: linear-gradient(rgba(22,46,54,.3), rgba(22,46,54,.3)), var(--photo, none);
   background-size: cover; background-position: center; background-attachment: fixed;
-  padding: 0 24px 120px; z-index: 2;
+  padding: 0 24px 120px; z-index: 2; display: flow-root;
 }
 .panel {
   max-width: 880px; margin: -220px auto 0; position: relative;
