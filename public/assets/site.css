@@ -65,7 +65,7 @@ section { position: relative; }
 
 /* Hero: copy on the left, the postcard photo on the right,
    hanging down over the sunrise band into the next section */
-.hero { background: var(--night); color: var(--cream); z-index: 3; }
+.hero { background: var(--night); color: var(--cream); z-index: 3; overflow: hidden; }
 .hero::after { /* faint sunrise glow behind the photo */
   content: ""; position: absolute; right: 0; bottom: 0; width: 60%; height: 80%;
   background: radial-gradient(closest-side, rgba(220,88,41,.22), rgba(220,88,41,0));
@@ -83,7 +83,7 @@ section { position: relative; }
 .hero-photo { /* the postcard in hand rises from the bottom edge of the hero */
   position: absolute; bottom: 0; right: max(24px, calc((100vw - var(--wrap)) / 2)); height: 94%; margin: 0; z-index: 1;
 }
-.hero-photo img { height: 100%; width: auto; filter: drop-shadow(0 28px 36px rgba(0, 0, 0, .35)); }
+.hero-photo img { height: 100%; width: auto; filter: drop-shadow(0 28px 36px rgba(0, 0, 0, .35)); transform: translateY(6%) rotate(8deg); transform-origin: 50% 100%; }
 
 /* The thin sunrise band from the homepage */
 .sunrise-band { height: 8px; background: linear-gradient(90deg, #974307 0%, var(--sunrise) 30%, #EB9168 65%, var(--sand) 100%); position: relative; z-index: 2; }
@@ -204,7 +204,7 @@ section { position: relative; }
 @media (max-width: 1000px) {
   .hero .wrap { min-height: 0; padding-bottom: 0; }
   .hero-photo { position: static; height: auto; width: min(82%, 420px); margin: 16px auto 0; }
-  .hero-photo img { width: 100%; height: auto; }
+  .hero-photo img { width: 100%; height: auto; transform: translateY(8%) rotate(8deg); }
 }
 
 /* Scroll motion (turned on by script; off for reduced motion) */
