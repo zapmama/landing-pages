@@ -123,7 +123,7 @@ section { position: relative; }
 @keyframes lit {
   0% { fill: var(--hazy); transform: scale(1); }
   35% { fill: var(--sunrise); transform: scale(1.5); filter: drop-shadow(0 0 6px #FFFBED) drop-shadow(0 0 10px rgba(220,88,41,.75)); }
-  100% { fill: var(--sunrise); transform: scale(1); filter: drop-shadow(0 0 4px rgba(220,88,41,.45)); }
+  100% { fill: var(--sunrise); transform: scale(1); filter: none; }
 }
 .js .route.in .homes path:nth-child(1) { animation-delay: 0.65s; }
 .js .route.in .homes path:nth-child(2) { animation-delay: 0.81s; }
