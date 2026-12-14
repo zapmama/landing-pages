@@ -149,6 +149,18 @@ section { position: relative; }
 .checks li { display: flex; gap: 14px; align-items: flex-start; color: var(--cream); font-size: 18px; }
 .checks svg { flex: none; margin-top: 4px; }
 
+/* Who it's for: cream band, copy left, business types right */
+.who { background: var(--cream); z-index: 1; }
+.who .wrap { display: flex; flex-wrap: wrap; gap: 48px 88px; padding-top: 120px; padding-bottom: 120px; }
+.who-copy { flex: 1 1 380px; display: flex; flex-direction: column; gap: 20px; }
+.who h2 { font-size: clamp(34px, 4vw, 46px); }
+.who .fit-note { color: var(--teal-text); font-size: 16px; padding-top: 4px; opacity: .85; }
+.types { flex: 1.3 1 520px; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; align-content: start; }
+.types li { padding: 22px 0; border-top: 1px solid rgba(22,46,54,.16); display: flex; flex-direction: column; gap: 6px; }
+.types h3 { font-size: 24px; color: var(--night); }
+.types p { font-size: 16px; margin: 0; }
+@media (max-width: 860px) { .who .wrap { padding-top: 80px; padding-bottom: 80px; } .types { grid-template-columns: 1fr; } }
+
 /* Night band with a large serif statement; the print panel rises into it */
 .statement { background: var(--night); z-index: 1; }
 .statement .wrap { padding-top: 120px; padding-bottom: 300px; }
