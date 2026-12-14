@@ -142,7 +142,7 @@
         <p class="micro">For local businesses in Rocklin, Roseville and across Placer County.</p>
       </div>
       <figure class="hero-photo" data-reveal>
-        <div class="hand" data-parallax="0.14" data-drift="-0.6"><img src="../assets/img/postcard-hand-arm.webp" alt="A hand holding a direct mail postcard designed for Clover Care, a memory care home in Rocklin" width="1300" height="1737"></div>
+        <div class="hand" data-sink="0.3" data-drift="0.12"><img src="../assets/img/postcard-hand.webp" alt="A hand holding a direct mail postcard designed for Clover Care, a memory care home in Rocklin" width="1000" height="1287"></div>
       </figure>
     </div>
   </section>
@@ -385,14 +385,21 @@
     document.querySelectorAll('[data-reveal], [data-play]').forEach((el) => io.observe(el));
 
     const movers = [...document.querySelectorAll('[data-parallax]')];
+    const sinkers = [...document.querySelectorAll('[data-sink]')];
     let ticking = false;
     const move = () => {
       const mid = innerHeight / 2;
       for (const el of movers) {
         const r = el.getBoundingClientRect();
         const off = (r.top + r.height / 2 - mid) * parseFloat(el.dataset.parallax);
-        const x = off * parseFloat(el.dataset.drift || 0);
-        el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + off.toFixed(1) + 'px,0)';
+        el.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
+      }
+      // the hand sinks (and drifts slightly right) as the page scrolls, so its cropped
+      // sleeve always stays below the hero edge and the mailbox behind it is uncovered
+      for (const el of sinkers) {
+        const y = Math.min(scrollY, innerHeight) * parseFloat(el.dataset.sink);
+        const x = y / parseFloat(el.dataset.sink) * parseFloat(el.dataset.drift || 0);
+        el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0)';
       }
       ticking = false;
     };
