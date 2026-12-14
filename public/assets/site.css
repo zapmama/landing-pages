@@ -66,11 +66,6 @@ section { position: relative; }
 /* Hero: copy on the left, the postcard photo on the right,
    hanging down over the sunrise band into the next section */
 .hero { background: var(--night); color: var(--cream); z-index: 3; overflow: hidden; }
-.hero::after { /* faint sunrise glow behind the photo */
-  content: ""; position: absolute; right: 0; bottom: 0; width: 60%; height: 80%;
-  background: radial-gradient(closest-side, rgba(220,88,41,.22), rgba(220,88,41,0));
-  pointer-events: none;
-}
 .hero .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 48px 64px; padding-top: 96px; padding-bottom: 72px; }
 .hero-copy { flex: 1 1 440px; display: flex; flex-direction: column; gap: 28px; position: relative; z-index: 2; }
 .hero h1 { color: var(--cream); font-size: clamp(44px, 5.6vw, 72px); line-height: 1.04; }
