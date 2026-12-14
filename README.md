@@ -1,21 +1,23 @@
 # landing-pages
 
-Landing pages for Krista Cavender Strategic Branding, served at offers.kcavenderdesign.com through Cloudflare Pages.
+Landing pages for Krista Cavender Strategic Branding, served at offers.kcavenderdesign.com by a Cloudflare Worker (static assets).
 
 ## Layout
 
-- `direct-mail/index.html`: direct mail and printing page (offers.kcavenderdesign.com/direct-mail/)
-- `assets/site.css`: shared styles, built from the Krista Cavender Design System
-- `assets/img/`: shared images and logos
-- `_redirects`: sends the bare domain to `/direct-mail/` for now
+- `public/direct-mail/index.html`: direct mail and printing page (offers.kcavenderdesign.com/direct-mail/)
+- `public/assets/site.css`: shared styles, built from the Krista Cavender Design System
+- `public/assets/img/`: shared images and logos
+- `public/_redirects`: sends the bare domain to `/direct-mail/` for now
 
-Each new landing page gets its own folder with an `index.html` and uses the shared `assets/`.
+Each new landing page gets its own folder in `public/` with an `index.html` and uses the shared `assets/`.
 
-## Cloudflare Pages settings
+## Cloudflare settings
 
-- Production branch: `main`
+The Worker project builds from `main`. `wrangler.jsonc` tells it to serve everything in `public/`.
+
 - Build command: none
-- Build output directory: `/`
+- Deploy command: `npx wrangler deploy`
+- Root directory: `/`
 
 ## Before launch
 

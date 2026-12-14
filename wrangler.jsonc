@@ -1,0 +1,8 @@
+{
+  // Serves the static landing pages in public/ as a Cloudflare Worker.
+  "name": "landing-pages",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
