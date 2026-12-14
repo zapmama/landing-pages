@@ -301,3 +301,4 @@ section { position: relative; }
 .compact .pieces .desc { flex: none; gap: 6px; font-size: 15px; }
 @media (max-width: 1000px) { .compact .pieces { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .compact .pieces { grid-template-columns: 1fr; gap: 0; } .compact .pieces li { padding: 20px 0; } .compact .panel { margin-top: -80px; } }
+.field .hint a { color: var(--teal); font-weight: 600; text-underline-offset: 3px; }
