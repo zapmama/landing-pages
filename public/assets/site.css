@@ -302,3 +302,6 @@ section { position: relative; }
 @media (max-width: 1000px) { .compact .pieces { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .compact .pieces { grid-template-columns: 1fr; gap: 0; } .compact .pieces li { padding: 20px 0; } .compact .panel { margin-top: -80px; } }
 .field .hint a { color: var(--teal); font-weight: 600; text-underline-offset: 3px; }
+.quote form > .hint { margin-top: -10px; font-size: 14px; color: #555658; }
+.quote form > .hint a { color: var(--teal); font-weight: 600; text-underline-offset: 3px; }
+.legend-note { font-weight: 400; color: #555658; margin-left: 4px; }
