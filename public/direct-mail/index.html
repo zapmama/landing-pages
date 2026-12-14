@@ -129,7 +129,7 @@
 
 <main id="main">
 
-  <section class="hero" style="--hero-photo: url('img/photo-hero-night.webp')">
+  <section class="hero" style="--hero-photo: url('img/photo-hero-dusk.webp')">
     <div class="hero-bg" aria-hidden="true"><div class="hero-bg-img" data-parallax="-0.22"></div></div>
     <div class="wrap">
       <div class="hero-copy" data-reveal>
@@ -142,7 +142,7 @@
         <p class="micro">For local businesses in Rocklin, Roseville and across Placer County.</p>
       </div>
       <figure class="hero-photo" data-reveal>
-        <div class="hand" data-parallax="0.14"><img src="../assets/img/postcard-hand.webp" alt="A hand holding a direct mail postcard designed for Clover Care, a memory care home in Rocklin" width="1000" height="1287"></div>
+        <div class="hand" data-parallax="0.14" data-drift="-0.6"><img src="../assets/img/postcard-hand-arm.webp" alt="A hand holding a direct mail postcard designed for Clover Care, a memory care home in Rocklin" width="1300" height="1737"></div>
       </figure>
     </div>
   </section>
@@ -391,7 +391,8 @@
       for (const el of movers) {
         const r = el.getBoundingClientRect();
         const off = (r.top + r.height / 2 - mid) * parseFloat(el.dataset.parallax);
-        el.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
+        const x = off * parseFloat(el.dataset.drift || 0);
+        el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + off.toFixed(1) + 'px,0)';
       }
       ticking = false;
     };
