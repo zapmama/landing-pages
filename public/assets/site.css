@@ -87,7 +87,7 @@ section { position: relative; }
 }
 /* Layered hero: photo background drifts slower than the hand in front */
 .hero-bg { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
-.hero-bg-img { position: absolute; left: 0; right: 0; top: -22%; bottom: -22%; background: var(--hero-photo, none) 92% 55% / auto 125% no-repeat; }
+.hero-bg-img { position: absolute; left: 0; right: 0; top: -22%; bottom: -22%; background: var(--hero-photo, none) 100% 55% / auto 132% no-repeat; }
 [data-sink] { will-change: transform; }
 .hero-bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(22,46,54,.97) 0%, rgba(22,46,54,.9) 36%, rgba(22,46,54,.35) 58%, rgba(22,46,54,.18) 100%), linear-gradient(0deg, rgba(22,46,54,.5), transparent 35%); }
 .hero-photo { z-index: 1; }
