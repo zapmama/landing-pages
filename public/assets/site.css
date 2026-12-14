@@ -103,7 +103,9 @@ section { position: relative; }
 .intro .wrap { display: flex; flex-wrap: wrap; gap: 56px 80px; padding-top: 104px; padding-bottom: 104px; }
 .intro-copy { flex: 1 1 480px; display: flex; flex-direction: column; gap: 24px; }
 .intro h2 { font-size: clamp(38px, 4.8vw, 60px); }
-.steps { list-style: none; margin: 16px 0 0; padding: 0; }
+.how-q { margin-top: 20px; display: flex; flex-direction: column; gap: 8px; }
+.how-q h3 { font-size: clamp(26px, 2.6vw, 32px); color: var(--night); letter-spacing: -0.02em; text-wrap: balance; }
+.steps { list-style: none; margin: 0; padding: 0; }
 .steps li { padding: 22px 0; border-top: 1px solid rgba(22,46,54,.18); display: flex; flex-direction: column; gap: 6px; }
 .steps li:last-child { border-bottom: 1px solid rgba(22,46,54,.18); }
 .steps h3 { font-size: 29px; color: var(--teal); }
@@ -289,3 +291,4 @@ section { position: relative; }
   * { transition: none !important; scroll-behavior: auto !important; }
   .wash, .panel-section, .statement { background-attachment: scroll; }
 }
+.nowrap { white-space: nowrap; }
