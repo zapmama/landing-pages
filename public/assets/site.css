@@ -98,18 +98,15 @@ section { position: relative; }
 .steps li { padding: 22px 0; border-top: 1px solid rgba(22,46,54,.18); display: flex; flex-direction: column; gap: 6px; }
 .steps li:last-child { border-bottom: 1px solid rgba(22,46,54,.18); }
 .steps h3 { font-size: 26px; color: var(--teal); }
-.intro-side { flex: 1 1 420px; display: flex; flex-direction: column; justify-content: flex-end; }
-.route {
-  margin: 0 0 -300px; background: var(--night); padding: 40px 40px 32px; box-shadow: var(--lift);
-  display: flex; flex-direction: column; gap: 20px; position: relative; z-index: 3;
-}
+.intro-side { flex: 1 1 420px; display: flex; flex-direction: column; justify-content: center; }
+.route { margin: 0; display: flex; flex-direction: column; gap: 16px; }
 .route svg { width: 100%; height: auto; }
-.route figcaption { color: var(--hazy-light); font-family: var(--serif); font-size: 22px; line-height: 1.3; }
+.route figcaption { color: var(--teal-text); font-family: var(--serif); font-size: 22px; line-height: 1.3; }
 /* Route map: the carrier route draws itself, then each home on it lights up */
 .js .route .trail { stroke-dasharray: 1000; stroke-dashoffset: 1000; }
 .js .route.in .trail { stroke-dashoffset: 0; transition: stroke-dashoffset 2.6s cubic-bezier(.45,0,.25,1) .3s; }
-.js .route .homes path { fill: #2C5B6C; transition: fill .45s ease; }
-.js .route.in .homes path { fill: var(--sand); }
+.js .route .homes path { fill: var(--hazy); transition: fill .45s ease; }
+.js .route.in .homes path { fill: var(--sunrise); }
 .js .route.in .homes path:nth-child(1) { transition-delay: 0.50s; }
 .js .route.in .homes path:nth-child(2) { transition-delay: 0.71s; }
 .js .route.in .homes path:nth-child(3) { transition-delay: 0.92s; }
@@ -134,7 +131,7 @@ section { position: relative; }
   color: var(--cream); overflow: hidden; z-index: 1;
 }
 .wash .watermark { position: absolute; left: -60px; top: 120px; width: 420px; opacity: .07; pointer-events: none; }
-.wash .wrap { padding-top: 360px; padding-bottom: 120px; display: flex; flex-wrap: wrap; gap: 56px 96px; }
+.wash .wrap { padding-top: 120px; padding-bottom: 120px; display: flex; flex-wrap: wrap; gap: 56px 96px; }
 .wash .col { flex: 1 1 400px; display: flex; flex-direction: column; gap: 20px; }
 .wash h2 { color: var(--cream); font-size: clamp(34px, 4vw, 46px); }
 .wash h3 { color: var(--cream); font-size: 28px; }
@@ -237,8 +234,7 @@ section { position: relative; }
   .hero .wrap { padding-top: 64px; }
   .intro .wrap { padding-top: 72px; padding-bottom: 72px; }
   .intro-side { padding-top: 0; }
-  .route { margin-bottom: -160px; padding: 28px; }
-  .wash .wrap { padding-top: 220px; padding-bottom: 80px; }
+  .wash .wrap { padding-top: 80px; padding-bottom: 80px; }
   .wash, .panel-section { background-attachment: scroll; }
   .statement .wrap { padding-top: 80px; padding-bottom: 200px; }
   .panel { margin-top: -140px; }
