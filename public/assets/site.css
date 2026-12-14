@@ -182,8 +182,18 @@ section { position: relative; }
 .pieces { list-style: none; margin: 40px 0 0; padding: 0; }
 .pieces li { display: flex; flex-wrap: wrap; gap: 8px 40px; padding: 28px 0; border-top: 1px solid var(--sand); }
 .pieces li:last-child { border-bottom: 1px solid var(--sand); }
-.pieces h3 { flex: 0 0 260px; font-size: 26px; }
-.pieces h3 span { background: linear-gradient(transparent 52%, var(--sand-light) 52%); padding: 0 4px; }
+.pieces h3 { flex: 0 0 320px; font-size: 26px; display: flex; align-items: center; gap: 18px; }
+.piece-art { flex: none; overflow: visible; }
+.piece-art g { transform-box: fill-box; }
+.a-swing { transform-origin: 50% 12%; animation: swing 4.5s ease-in-out infinite alternate; }
+.a-tilt { transform-origin: 50% 50%; animation: tilt 5s ease-in-out infinite alternate; }
+.a-fan { transform-origin: 30% 80%; animation: fan 4s ease-in-out infinite alternate; }
+.a-sway { transform-origin: 50% 8%; animation: swing 3.6s ease-in-out infinite alternate; }
+@keyframes swing { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+@keyframes tilt { from { transform: rotate(-3deg) translateY(1px); } to { transform: rotate(3deg) translateY(-1px); } }
+@keyframes fan { from { transform: rotate(0deg); } to { transform: rotate(-7deg) translateY(-1px); } }
+.pieces h3 .label { flex: 1; }
+.pieces h3 .label span { -webkit-box-decoration-break: clone; box-decoration-break: clone; background: linear-gradient(transparent 52%, var(--sand-light) 52%); padding: 0 4px; }
 .pieces .desc { flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px; }
 .price { font-family: var(--serif); font-size: 20px; color: var(--night); }
 
@@ -266,6 +276,7 @@ section { position: relative; }
   .quote-head { padding-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .piece-art g { animation: none; }
   * { transition: none !important; scroll-behavior: auto !important; }
   .wash, .panel-section { background-attachment: scroll; }
 }
