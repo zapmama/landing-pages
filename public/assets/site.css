@@ -291,10 +291,11 @@ section { position: relative; }
 }
 .nowrap { white-space: nowrap; }
 
-/* More local marketing: a compact panel after the form, lifted over the quote section */
+/* More local ads: a compact panel after the form, lifted over the quote section */
 .panel-section.compact { padding-bottom: 136px; }
 .compact .panel { max-width: calc(var(--wrap) - 64px); margin-top: -110px; padding: 48px clamp(24px, 4vw, 56px); }
 .compact .panel h2 { font-size: clamp(28px, 2.8vw, 36px); max-width: 640px; text-wrap: balance; }
+.compact .panel-head { align-items: center; }
 .compact .pieces { margin-top: 28px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px 28px; }
 .compact .pieces li, .compact .pieces li:last-child { flex-direction: column; flex-wrap: nowrap; gap: 8px; padding: 0; border: 0; }
 .compact .pieces h3 { flex: none; font-size: 22px; flex-direction: column; align-items: flex-start; gap: 12px; }
