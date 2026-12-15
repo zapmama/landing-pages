@@ -157,7 +157,7 @@
         </div>
       </div>
       <figure class="hero-photo" data-reveal>
-        <div class="hand" data-sink="0.3" data-drift="0.12"><img src="../assets/img/postcard-hand.webp" alt="A hand holding a direct mail postcard designed for Clover Care, a memory care home in Rocklin" width="1000" height="1287"></div>
+        <div class="hand" data-sink="0.3" data-drift="-0.12"><img src="../assets/img/postcard-hand.webp" alt="A hand holding a direct mail postcard designed for Clover Care, a memory care home in Rocklin" width="1000" height="1287"></div>
       </figure>
     </div>
   </section>
@@ -433,7 +433,7 @@ document.querySelectorAll('.usps-map').forEach((a) => a.addEventListener('click'
         const off = (r.top + r.height / 2 - mid) * parseFloat(el.dataset.parallax);
         el.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
       }
-      // the hand sinks (and drifts slightly right) as the page scrolls, so its cropped
+      // the hand sinks (and drifts slightly left) as the page scrolls, so its cropped
       // sleeve always stays below the hero edge and the mailbox behind it is uncovered
       for (const el of sinkers) {
         const y = Math.min(scrollY, innerHeight) * parseFloat(el.dataset.sink);
