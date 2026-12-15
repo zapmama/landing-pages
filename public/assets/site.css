@@ -229,7 +229,7 @@ section { position: relative; }
 .quote h2 { color: var(--cream); font-size: clamp(40px, 5vw, 62px); }
 .quote .lede { font-size: 19px; color: #E3E9EB; }
 .quote .lede a { color: var(--cream); font-weight: 600; }
-.quote form {
+.quote form, .quote-thanks {
   flex: 1.4 1 520px; margin-top: -220px; background: var(--cream); color: var(--night);
   padding: 48px clamp(24px, 4vw, 48px); box-shadow: var(--lift);
   display: flex; flex-direction: column; gap: 24px;
@@ -281,7 +281,7 @@ section { position: relative; }
   .pieces h3 { flex-basis: 100%; }
   .faq .wrap { padding-top: 80px; padding-bottom: 200px; }
   .faq details p { padding-right: 0; }
-  .quote form { margin-top: -140px; order: -1; }
+  .quote form, .quote-thanks { margin-top: -140px; order: -1; }
   .quote-head { padding-top: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -332,3 +332,16 @@ section { position: relative; }
   .display-copy { padding: 56px 24px 72px; }
 }
 @media (prefers-reduced-motion: reduce) { .a-rock { animation: none; } }
+
+/* Quote form: inline errors, sending state, thank-you */
+.quote .error { margin: 0; font-size: 14px; line-height: 1.45; color: #A2341B; }
+.quote .error:empty { display: none; }
+.field input[aria-invalid="true"], .field select[aria-invalid="true"] { border-color: #A2341B; box-shadow: inset 0 0 0 1px #A2341B; }
+.quote fieldset[aria-invalid="true"] .options label { border-color: #A2341B; }
+.quote fieldset .error { margin-top: 10px; }
+.form-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.form-foot .btn[aria-busy="true"] { opacity: .8; cursor: progress; }
+.quote-thanks { justify-content: center; min-height: 360px; padding-top: 64px; padding-bottom: 64px; }
+.quote form[hidden], .quote-thanks[hidden] { display: none; }
+.quote-thanks h3 { font-size: clamp(32px, 3.4vw, 44px); letter-spacing: -0.05em; line-height: 1.02; outline: none; text-wrap: balance; }
+.quote-thanks p { max-width: 460px; }

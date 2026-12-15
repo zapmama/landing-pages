@@ -318,32 +318,33 @@
         <h2>Let’s get your business in every mailbox.</h2>
         <p class="lede">You’ll get route options for your area, with a quote for each. No obligation, and nothing is booked until you say “go.”</p>
       </div>
-      <!-- The form needs somewhere to send. Point action at a form service
-           or a Cloudflare Pages Function before going live. -->
-      <form action="#" method="post">
+      <!-- Submits straight to the "Direct Mail Quote Request" form in Wix Forms (see
+           assets/js/quote-form.js), so each request lands in Wix submissions and contacts. -->
+      <form class="quote-form" action="#" method="post" data-wix-form="direct_mail_quote_request">
         <div class="fields">
-          <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
-          <div class="field"><label for="business">Business name</label><input id="business" name="business" autocomplete="organization" required></div>
-          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
-          <div class="field"><label for="biz-zip">Your business ZIP code</label><input id="biz-zip" name="business_zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" autocomplete="postal-code" required></div>
-          <div class="field"><label for="zips">ZIP codes you want to reach (optional)</label><input id="zips" name="zip_codes" placeholder="95765, 95678" aria-describedby="zips-hint"></div>
+          <div class="field"><label for="name">Your name</label><input id="name" name="your_name_z2759i" autocomplete="name" required aria-describedby="err-your_name_z2759i"><p class="error" id="err-your_name_z2759i" role="alert"></p></div>
+          <div class="field"><label for="business">Business name</label><input id="business" name="business_name_dlfimk" autocomplete="organization" required aria-describedby="err-business_name_dlfimk"><p class="error" id="err-business_name_dlfimk" role="alert"></p></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email_z5tekj" type="email" inputmode="email" autocomplete="email" required aria-describedby="err-email_z5tekj"><p class="error" id="err-email_z5tekj" role="alert"></p></div>
+          <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone_frhv7h" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="err-phone_frhv7h"><p class="error" id="err-phone_frhv7h" role="alert"></p></div>
+          <div class="field"><label for="biz-zip">Your business ZIP code</label><input id="biz-zip" name="business_zip_2rwho4" inputmode="numeric" pattern="[0-9]{5}" minlength="5" maxlength="5" autocomplete="postal-code" required aria-describedby="err-business_zip_2rwho4"><p class="error" id="err-business_zip_2rwho4" role="alert"></p></div>
+          <div class="field"><label for="zips">ZIP codes you want to reach (optional)</label><input id="zips" name="zip_codes_to_reach_tqweoy" maxlength="500" placeholder="95765, 95678" aria-describedby="zips-hint err-zip_codes_to_reach_tqweoy"><p class="error" id="err-zip_codes_to_reach_tqweoy" role="alert"></p></div>
         </div>
         <p class="hint" id="zips-hint">Not sure where to mail? You’ll get route suggestions with your quote, or you can <a class="usps-map" href="https://eddm.usps.com/eddm/select-routes.htm" target="_blank" rel="noopener">browse routes on the USPS map</a>.</p>
-        <fieldset>
+        <fieldset aria-describedby="err-best_customer_ebzi8v">
           <legend>Who is your best customer? <span class="legend-note">Choose any that apply.</span></legend>
           <div class="options">
-            <label><input type="checkbox" name="best_customer" value="Homeowners">Homeowners</label>
-            <label><input type="checkbox" name="best_customer" value="Young families">Young families</label>
-            <label><input type="checkbox" name="best_customer" value="Retirees">Retirees</label>
-            <label><input type="checkbox" name="best_customer" value="Higher-income households">Higher-income households</label>
-            <label><input type="checkbox" name="best_customer" value="Other businesses">Other businesses</label>
-            <label><input type="checkbox" name="best_customer" value="Everyone nearby">Everyone nearby</label>
+            <label><input type="checkbox" name="best_customer_ebzi8v" value="Homeowners">Homeowners</label>
+            <label><input type="checkbox" name="best_customer_ebzi8v" value="Young families">Young families</label>
+            <label><input type="checkbox" name="best_customer_ebzi8v" value="Retirees">Retirees</label>
+            <label><input type="checkbox" name="best_customer_ebzi8v" value="Higher-income households">Higher-income households</label>
+            <label><input type="checkbox" name="best_customer_ebzi8v" value="Other businesses">Other businesses</label>
+            <label><input type="checkbox" name="best_customer_ebzi8v" value="Everyone nearby">Everyone nearby</label>
           </div>
+          <p class="error" id="err-best_customer_ebzi8v" role="alert"></p>
         </fieldset>
         <div class="field">
           <label for="homes">About how many homes do you want to reach?</label>
-          <select id="homes" name="homes">
+          <select id="homes" name="homes_to_reach_629px5" aria-describedby="err-homes_to_reach_629px5">
             <option value="" selected>Choose one</option>
             <option>Under 1,000</option>
             <option>1,000–2,500</option>
@@ -351,9 +352,11 @@
             <option>5,000+</option>
             <option>Not sure</option>
           </select>
+          <p class="error" id="err-homes_to_reach_629px5" role="alert"></p>
         </div>
         <div class="form-foot">
           <button class="btn" type="submit">Get my quote</button>
+          <p class="error form-error" id="err-form" role="alert"></p>
         </div>
       </form>
     </div>
@@ -444,5 +447,6 @@ document.querySelectorAll('.usps-map').forEach((a) => a.addEventListener('click'
   }
 }
 </script>
+<script type="module" src="../assets/js/quote-form.js"></script>
 </body>
 </html>
