@@ -111,6 +111,8 @@ section { position: relative; }
 /* Postcard stack layered across the cream and teal sections */
 .postcards { position: absolute; z-index: 4; bottom: 0; right: max(24px, calc((100vw - var(--wrap)) / 2 + 24px)); width: 400px; transform: translateY(55%) rotate(-4deg); pointer-events: none; }
 .postcards img { width: 100%; height: auto; filter: drop-shadow(0 22px 28px rgba(14,33,40,.28)); }
+/* Line the stack up with the second column of the section below ("Everything that’s done for you") */
+@media (min-width: 961px) { .postcards { right: auto; left: calc(50% + 52px); } }
 @media (max-width: 860px) { .postcards { width: 220px; right: 24px; } }
 .route { margin: 0; display: flex; flex-direction: column; gap: 16px; }
 .route svg { width: 100%; height: auto; }
