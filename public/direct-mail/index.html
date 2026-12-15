@@ -417,13 +417,13 @@ document.querySelectorAll('.usps-map').forEach((a) => a.addEventListener('click'
     }, { rootMargin: '0px 0px -10% 0px' });
     document.querySelectorAll('[data-reveal], [data-play]').forEach((el) => io.observe(el));
 
-    // Sky parallax: the sunset behind the printed pieces panel drifts from 15% to 45% as it scrolls through view
+    // Sky parallax: the sunset behind the printed pieces panel drifts from 5% to 60% between entering view and the page end
     const sky = document.querySelector('.panel-section.compact');
     if (sky) {
       const drift = () => {
         const r = sky.getBoundingClientRect();
-        const t = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight + r.height)));
-        sky.style.setProperty('--sky-y', (15 + t * 30).toFixed(1) + '%');
+        const t = Math.min(1, Math.max(0, (innerHeight - r.top) / r.height));
+        sky.style.setProperty('--sky-y', (5 + t * 55).toFixed(1) + '%');
       };
       addEventListener('scroll', () => requestAnimationFrame(drift), { passive: true });
       drift();
