@@ -294,9 +294,8 @@ section { position: relative; }
 .nowrap { white-space: nowrap; }
 
 /* More printed pieces: a compact panel after the form, lifted over the quote section */
-.panel-section.compact { padding-bottom: 136px; background-image: url('img/photo-sky-sunset.webp'); background-size: cover; background-position: center 60%; }
-/* Sunset sky stays put while the page scrolls past it (parallax); phones scroll it normally */
-@media (min-width: 861px) and (prefers-reduced-motion: no-preference) { .panel-section.compact { background-attachment: fixed; } }
+.panel-section.compact { padding-bottom: 136px; background-image: url('img/photo-sky-sunset.webp'); background-size: cover; background-position: center var(--sky-y, 30%); background-attachment: scroll; }
+/* The sky drifts slowly as the page scrolls (see the sky parallax script), framed on the cloud streaks */
 .compact .panel { max-width: calc(var(--wrap) - 64px); margin-top: -110px; padding: 48px clamp(24px, 4vw, 56px); }
 .compact .panel h2 { font-size: clamp(28px, 2.8vw, 36px); max-width: 640px; text-wrap: balance; }
 .compact .panel-head { align-items: center; }
