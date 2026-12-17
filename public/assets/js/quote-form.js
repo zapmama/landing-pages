@@ -1,6 +1,6 @@
 // Quote form → Wix Forms.
 //
-// The markup in direct-mail/index.html is authored for the page's design; every control's `name` is
+// The markup in every-door-direct-mail/index.html is authored for the page's design; every control's `name` is
 // a field `target` from the live "Direct Mail Quote Request" form in Wix (wix/wix-forms.config.js).
 // On submit this reads the LIVE schema, validates against it, and creates the submission with an
 // anonymous visitor token from the site's public client id. Wix then stores the submission, creates

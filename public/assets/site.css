@@ -215,6 +215,7 @@ section { position: relative; }
 .faq details:last-of-type { border-bottom: 1px solid rgba(255,251,237,.28); }
 .faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 24px 0; font-size: 18px; color: var(--cream); }
 .faq summary::-webkit-details-marker { display: none; }
+.faq summary h3 { margin: 0; font: inherit; letter-spacing: inherit; line-height: 1.4; color: inherit; }
 .faq summary svg { flex: none; transition: transform .22s; }
 .faq details[open] summary svg { transform: rotate(180deg); }
 .faq details p { padding: 0 48px 28px 0; color: #E3E9EB; }
