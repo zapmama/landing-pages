@@ -231,6 +231,7 @@ section { position: relative; }
 .quote h2 { color: var(--cream); font-size: clamp(40px, 5vw, 62px); }
 .quote .lede { font-size: 19px; color: #E3E9EB; }
 .quote .lede a { color: var(--cream); font-weight: 600; }
+.quote .fine-print { margin-top: -8px; font-size: 13px; line-height: 1.5; color: #B9C9CF; max-width: 420px; }
 .quote form, .quote-thanks {
   flex: 1.4 1 520px; margin-top: -220px; background: var(--cream); color: var(--night);
   padding: 48px clamp(24px, 4vw, 48px); box-shadow: var(--lift);
