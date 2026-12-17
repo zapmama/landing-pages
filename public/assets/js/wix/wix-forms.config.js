@@ -14,6 +14,7 @@ export const WIX_FORMS = {
       zip_codes_to_reach_tqweoy: true,
       best_customer_ebzi8v: true,
       homes_to_reach_629px5: true,
+      mail_to_rkb3fq: true,
     },
   },
 };
