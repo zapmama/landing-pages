@@ -23,6 +23,7 @@
 
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; }
+#get-quote { scroll-margin-top: 24px; }
 body {
   margin: 0; overflow-x: clip;
   font-family: var(--sans); font-size: 17px; line-height: 1.6;
