@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://offers.kcavenderdesign.com/sitemap.xml
+Sitemap: https://offers.kristacavender.com/sitemap.xml
