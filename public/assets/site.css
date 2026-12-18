@@ -239,6 +239,9 @@ section { position: relative; }
   padding: 48px clamp(24px, 4vw, 48px); box-shadow: var(--lift);
   display: flex; flex-direction: column; gap: 24px;
 }
+.form-head { display: flex; flex-direction: column; gap: 8px; padding-bottom: 20px; border-bottom: 1px solid rgba(22,46,54,.15); }
+.form-head h3 { font-size: clamp(28px, 3vw, 38px); letter-spacing: -0.05em; line-height: 1.05; color: var(--night); text-wrap: balance; }
+.form-head p { font-size: 17px; line-height: 1.5; color: #2C5B6C; margin: 0; }
 .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
 .field { display: flex; flex-direction: column; gap: 8px; }
 .field label, .quote legend { font-size: 14px; font-weight: 600; color: var(--night); }
