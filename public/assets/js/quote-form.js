@@ -232,8 +232,8 @@ function showThanks(form, values, fields) {
   heading.textContent = firstName ? `Thank you, ${firstName}. Your request is in.` : "Thank you. Your request is in.";
   const body = document.createElement("p");
   body.textContent = email
-    ? `Your quote and suggested mail routes will be sent to ${email}.`
-    : "Your quote and suggested mail routes will be sent to your email.";
+    ? `Your quote and suggested mail routes will arrive at ${email} within one business day.`
+    : "Your quote and suggested mail routes will arrive in your inbox within one business day.";
   panel.append(heading, body);
 
   form.hidden = true;
