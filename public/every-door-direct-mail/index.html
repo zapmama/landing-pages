@@ -491,7 +491,10 @@ document.querySelectorAll('.usps-map').forEach((a) => a.addEventListener('click'
       }
       // the hand sinks (and drifts slightly left) as the page scrolls, so its cropped
       // sleeve always stays below the hero edge and the mailbox behind it is uncovered
+      // on phones the hand sits in the page flow under the buttons, so it stays put
+      const still = matchMedia('(max-width: 1000px)').matches;
       for (const el of sinkers) {
+        if (still) { el.style.transform = ''; continue; }
         const y = Math.min(scrollY, innerHeight) * parseFloat(el.dataset.sink);
         const x = y / parseFloat(el.dataset.sink) * parseFloat(el.dataset.drift || 0);
         el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0)';
