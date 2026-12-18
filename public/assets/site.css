@@ -274,7 +274,7 @@ section { position: relative; }
   .hero-copy { gap: 22px; }
   .hero .lede { font-size: 18px; }
   .hero-photo { width: min(100%, 440px); margin-top: 0; }
-  .hero-photo img { transform: translateY(12%) rotate(8deg); }
+  .hero-photo img { transform: translate(-8%, 12%) rotate(8deg); }
 }
 
 /* Scroll motion (turned on by script; off for reduced motion) */
